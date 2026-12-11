@@ -77,3 +77,7 @@ document.getElementById("%").addEventListener("click",()=>{
 	display.value = ""
 	display.value = result
 })
+
+display.addEventListener("onkeypress",(event)=>{
+    display.value += event.target.textContent
+})
